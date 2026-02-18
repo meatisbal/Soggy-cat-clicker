@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Soggy Cat Clicker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP INFO -->
+<div class="topBar">
+  <h1 id="money">0 Cats</h1>
+  <p id="perSecond">0 per second</p>
+</div>
+
+<!-- MAIN CONTENT AREA -->
+<div id="content">
+
+  <!-- CLICK TAB -->
+  <div id="tab-click" class="tab active">
+    <div class="clickArea">
+      <img src="icon.png" id="cat">
+      <div id="floating"></div>
+    </div>
+  </div>
+
+  <!-- SHOP TAB -->
+  <div id="tab-shop" class="tab">
+    <div id="shop"></div>
+  </div>
+
+  <!-- ACHIEVEMENTS TAB -->
+  <div id="tab-achievements" class="tab">
+    <div id="achievements"></div>
+  </div>
+
+  <!-- STATS TAB -->
+  <div id="tab-stats" class="tab">
+    <div class="statsBox">
+      <p>All-Time Cats: <span id="statAllTime">0</span></p>
+      <p>This Prestige Run: <span id="statRun">0</span></p>
+      <p>Total Prestiges: <span id="statPrestige">0</span></p>
+      <p>Total Buildings Bought: <span id="statBuildings">0</span></p>
+    </div>
+  </div>
+
+  <!-- MISC TAB -->
+  <div id="tab-misc" class="tab">
+    <div class="miscBox">
+      <p>Prestige at 1,000,000 Cats</p>
+      <button id="prestigeBtn">Prestige</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottomNav">
+  <button data-tab="click">🐾</button>
+  <button data-tab="shop">🛒</button>
+  <button data-tab="achievements">🏆</button>
+  <button data-tab="stats">📊</button>
+  <button data-tab="misc">✨</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
